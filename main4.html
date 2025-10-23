@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>More webpages</title>
+    </head>
+    <style>
+        body {
+            margin: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            background-color: skyblue;
+        }
+    
+        .topnav {
+            overflow: hidden;
+            background-color: lightblue;
+        }
+    
+        .topnav a {
+            float: left;
+            color: teal;
+            text-align: top;
+            padding: 14px;
+            text-decoration: none;
+    
+        }
+    
+        .topnav a:hover {
+            background-color: white;
+            color: darkblue;
+        }
+
+    </style>
+    
+    </html> 
+    <body>
+        <div class="topnav">
+            <a class="active">Active</a>
+            <a href="main3.html">Home</a>
+            <a href="main2.html">Gallery</a>
+            <a href="main.html">Contact</a>
+            <a href="main4.html">Games</a>
+        </div>
+        <h1>Kasteye</h1>
+        <p>Kasteye is a group which has five in that group there names are: Sophia(The leader), Manon(My favourite one), Daniela(My second favourite one), Yoonchae(the youngest one) Lara(The fourth oldest.) </p>
+        </body>
+        <section>
+        <img class="mySlides" src="download (3).jpg" alt="Food" weight="300px" height="300px">
+        <img class="mySlides" src="download (5).jpg" alt="Food" weight="300px" height="300px">
+        <img class="mySlides" src="download (4).jpg" alt="Food" weight="300px" height="300px">
+        <img class="mySlides" src="download (6).jpg" alt="Food" weight="300px" height="300px">
+        <img class="mySlides" src="download (8).jpg" alt="Food" weight="300px" height="300px">
+        <img class="mySlides" src="download (7).jpg" alt="Food" weight="300px" height="300px">
+    </section>
+    <script>
+        //Automatic Slideshow
+        var myIndex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            myIndex++;
+            if (myIndex > x.length) { myIndex = 1 }
+            x[myIndex - 1].style.display = "block";
+            setTimeout(carousel, 3000);
+        }
+    </script>
+    <div id="footer">
+        <p>Contact 08009565432</p>
+        <p>email = treasure.olanipekun@gmail.com</p>
+        <p>Shop = Codingal</p>
+
+    
+</html>
